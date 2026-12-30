@@ -24,11 +24,12 @@ Under the section `Settings/CI CD` then `General pipelines`
   - `expire`
   - `key 1`
   - `expire`
+  - `save`
+- `gpg --fingerprint keyid`
 - `gpg --export keyid`
 - upload to
   - Ubuntu keyserver
-  - GitHub
-  - PSO
+  - GitHub (delete and re-add)
   - Thunderbird
 
 ## Release
@@ -64,3 +65,4 @@ Under the section `Settings/CI CD` then `General pipelines`
 ## Reverse dependencies
 - `build-rdeps`
 - `apt rdepends`
+- `apt-cache depends`
